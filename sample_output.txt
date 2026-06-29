@@ -1,0 +1,31 @@
+Enter the number of edges: 5
+Enter the edges (u, v, capacity, cost) one by one:
+(Note: u and v are the start and end vertices of a directed edge.)
+Edge 1: 
+enter the u:0
+enter the v:1
+enter the capacity:2
+enter the cost:1
+Edge 2: 
+enter the u:0
+enter the v:2
+enter the capacity:1
+enter the cost:2
+Edge 3: 
+enter the u:1
+enter the v:2
+enter the capacity:1
+enter the cost:1
+Edge 4: 
+enter the u:1
+enter the v:3
+enter the capacity:1
+enter the cost:3
+Edge 5: 
+enter the u:2
+enter the v:3
+enter the capacity:2
+enter the cost:1
+Enter the source and sink nodes (0 to 99): 0 3
+The minimum cost of the maximum flow is: 10.0
+The maximum flow is: 3
